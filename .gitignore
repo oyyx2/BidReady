@@ -1,0 +1,17 @@
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env
+.env.*
+!.env.example
+data/
+# Covers the SQLite database and its -wal, -shm, and -journal sidecars.
+*.sqlite3*
+*.accounts
+*.fernet
+*.log
+.DS_Store
+# Local tender files. The app keeps parsed text in the database, not these originals.
+*.pdf
+*.docx
